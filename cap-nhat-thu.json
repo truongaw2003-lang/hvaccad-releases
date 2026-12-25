@@ -1,0 +1,14 @@
+{
+  "ver": "202612250335",
+  "ghichu": "Them phat hanh 2 buoc (kenh thu/kenh chinh). Ban nen tang cho ca 2022-2024 va 2027.",
+  "ban": {
+    "fx": {
+      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2022_202612250335.zip",
+      "sha": "fcc34a689a84899a39fa3b1333ea2f38de1920c2b4248380d82371baa2ab7b82"
+    },
+    "net10": {
+      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2027_202612250335.zip",
+      "sha": "b2a45e571699d28e9c0691a3cbaa07c6a9de3a9986b1ba2a94fddc327ca17096"
+    }
+  }
+}
