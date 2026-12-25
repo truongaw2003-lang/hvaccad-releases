@@ -1,14 +1,14 @@
 {
-  "ver": "202612250411",
-  "ghichu": "Ban thu cap nhat (co lenh HVACCAPNHAT + hien phien ban).",
+  "ver": "202612250415",
+  "ghichu": "Tai cap nhat tu dong thu lai nhieu lan + duong du phong (sua loi 503 khi GitHub ban).",
   "ban": {
     "fx": {
-      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2022_202612250411.zip",
-      "sha": "08cc95f4b4dd12eb158e121700bfe707cc9f612f888dd2bd698423b1a4652fc0"
+      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2022_202612250415.zip",
+      "sha": "4a6d2bdeefdd462c48510cc3d5bce4cd125008b64d1cbc4b955eb66b30155763"
     },
     "net10": {
-      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2027_202612250411.zip",
-      "sha": "776f59ad5f2c84e81ccfdd9046d2b35dead984907162d672c04f1f8e85d16c25"
+      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2027_202612250415.zip",
+      "sha": "10d04172299a7741e832c14d2f3468b0ced195ea6f993c2b7d1d7b4367642b97"
     }
   }
 }
