@@ -1,14 +1,14 @@
 {
-  "ver": "202612250918",
-  "ghichu": "Tao layout: 4 loai vung in (101/201/301/401), chon file khung ten, khung nhin khit khung in.",
+  "ver": "202612250920",
+  "ghichu": "Sua loi hien thong bao khi cap nhat; Tao layout 4 loai vung in, chon file khung ten.",
   "ban": {
     "fx": {
-      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2022_202612250918.zip",
-      "sha": "9d61a44d342b1fbc272acd4256ccda8f6818c8f07556f41b55b79cc017220756"
+      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2022_202612250920.zip",
+      "sha": "e44c142cbfa2f30bd64d9709a031c927f0f21ced883fc67e26ba8056951cda5f"
     },
     "net10": {
-      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2027_202612250918.zip",
-      "sha": "bff11b6abc524baf8e7e909748c93e96836b2ed3e85f0af548e5028724d6d03a"
+      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2027_202612250920.zip",
+      "sha": "10a6be83e99b46943ac83ad40002948a5f984cd716de28e4667f89a8c6d6e9a7"
     }
   }
 }
