@@ -1,14 +1,14 @@
 {
-  "ver": "202612250728",
-  "ghichu": "Tao layout 4 loai: so do nguyen ly (101), MB ong gio (201), MB ong gas (301), MB dieu khien (401).",
+  "ver": "202612250918",
+  "ghichu": "Tao layout: 4 loai vung in (101/201/301/401), chon file khung ten, khung nhin khit khung in.",
   "ban": {
     "fx": {
-      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2022_202612250728.zip",
-      "sha": "8273c8d798dcf5c3cf7b1a2e0f8f62964c43c87d94849c1e90a5cea735a7692c"
+      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2022_202612250918.zip",
+      "sha": "9d61a44d342b1fbc272acd4256ccda8f6818c8f07556f41b55b79cc017220756"
     },
     "net10": {
-      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2027_202612250728.zip",
-      "sha": "55496576dc2f2c8ea47ea2f6b62ea746f7d4beab5db512f036053aa334b2a515"
+      "url": "https://raw.githubusercontent.com/truongaw2003-lang/hvaccad-releases/main/HvacCad_AutoCAD2027_202612250918.zip",
+      "sha": "bff11b6abc524baf8e7e909748c93e96836b2ed3e85f0af548e5028724d6d03a"
     }
   }
 }
